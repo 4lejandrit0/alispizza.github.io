@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(120deg, #1100ff, #e74c3c);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 50px;
+}
+
+header p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #000000;
+}
+/* MENU */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.item {
+    background: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 45px;
+    box-shadow: 0 10px 20px rgba(238, 229, 229, 0.08);
+    transition: transform 0.3s;
+}
+
+.item:hover {
+    transform: translateY(-5px);
+}
+
+.item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.item h3 {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.item p {
+    font-size: 16px;
+    color: #666;
+}
+
+.price {
+    display: flex;
+    margin: 5px 0px;
+    font-size: 18px;
+    font-weight: 700;
+    align-items: center;
+
+    }
+.item h1 {
+    margin: 15px 15px;
+    font-size: 25px;
+    font-weight: 600;
+    color: rgb(250, 4, 4);
+}
+
+
+/* BOTON WHATSAPP */
+.btn-wpp {
+    display: block;
+    text-align: center;
+    background: #25D366;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-wpp:hover {
+    background: #1ebe5d;
+}
+
+/* INFO */
+.info {
+    margin-top: 30px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #777;
+    margin-top: 20px;
+}
